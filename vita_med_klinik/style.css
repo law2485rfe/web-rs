@@ -1,0 +1,89 @@
+/* Blue-White theme for Vita Med */
+:root{
+  --blue-1:#0b57a4;
+  --blue-2:#0d6efd;
+  --blue-3:#cfe9ff;
+  --white:#ffffff;
+  --muted:#6c757d;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background:linear-gradient(180deg, #f7fbff 0%, #ffffff 100%);
+  color:var(--blue-1);
+}
+
+header{
+  background:linear-gradient(90deg,var(--blue-2),var(--blue-1));
+  color:var(--white);
+  padding:28px 20px;
+  text-align:center;
+  box-shadow:0 2px 8px rgba(11,87,164,0.12);
+}
+
+header h1{margin:0;letter-spacing:1px}
+header p{margin:6px 0 0;font-size:14px;color:rgba(255,255,255,0.9)}
+
+nav{
+  background:var(--blue-3);
+  padding:10px 12px;
+  display:flex;
+  justify-content:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  text-decoration:none;
+  padding:8px 14px;
+  border-radius:8px;
+  color:var(--blue-1);
+  background:var(--white);
+  border:1px solid rgba(13,110,253,0.12);
+  font-weight:600;
+}
+
+nav a.active{
+  background:linear-gradient(90deg,var(--blue-2),var(--blue-1));
+  color:var(--white);
+}
+
+main{padding:22px 16px;max-width:1100px;margin:0 auto}
+.hero{display:flex;gap:20px;align-items:center;justify-content:center;flex-wrap:wrap}
+.hero img{width:150px;opacity:0.95}
+.hero h2{margin:0 0 6px}
+.hero p{margin:0;color:var(--muted)}
+
+.quick{display:flex;gap:16px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.card{
+  background:var(--white);
+  padding:18px;
+  width:260px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(13,110,253,0.06);
+  text-align:left;
+}
+.card h3{margin:0 0 6px}
+.card p{margin:0 0 12px;color:var(--muted)}
+.card a{display:inline-block;padding:8px 12px;text-decoration:none;background:var(--blue-2);color:var(--white);border-radius:8px;font-weight:600}
+
+table{width:100%;border-collapse:collapse;margin-top:18px}
+th,td{padding:10px;border:1px solid #e6f2ff;text-align:left}
+th{background:var(--blue-2);color:var(--white)}
+tr:nth-child(even){background:#f6fbff}
+
+.form-box{max-width:720px;margin:20px auto;background:var(--white);padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(11,87,164,0.06)}
+.form-row{display:flex;gap:10px;flex-wrap:wrap}
+.form-row > label{flex:1;min-width:150px;display:flex;flex-direction:column;font-size:14px}
+input[type="text"], input[type="number"], input[type="date"], textarea, select{
+  padding:8px;border:1px solid #d6eaff;border-radius:8px;margin-top:6px
+}
+button{
+  padding:10px 14px;border:none;border-radius:8px;background:var(--blue-2);color:var(--white);cursor:pointer;font-weight:700
+}
+.button-danger{background:#dc3545}
+footer{background:var(--blue-1);color:var(--white);text-align:center;padding:14px;margin-top:22px}
+.small-muted{color:var(--muted);font-size:13px}
+.link-delete{color:#c82333;text-decoration:none;font-weight:600}
